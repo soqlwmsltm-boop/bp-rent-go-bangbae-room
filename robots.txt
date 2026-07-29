@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://go-bangbae-room.xyz/sitemap.xml
 Sitemap: https://go-bangbae-room.xyz/sitemap-index.xml
